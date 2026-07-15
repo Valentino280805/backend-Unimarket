@@ -7,4 +7,5 @@ node_modules
 node_modules/
 .env
 generated/
-prisma/migrations/
+prisma/migrations/node_modules/
+.env
